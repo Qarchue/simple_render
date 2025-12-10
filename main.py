@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 COOKIE = ""
 
+
 # [視覺調整]
 TEXT_CONFIG = {
     "font_path": "ARIAL.TTF",      
